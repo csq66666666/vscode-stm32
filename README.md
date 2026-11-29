@@ -16,6 +16,8 @@
 * **零红线代码提示**：`clangd` 读取 `compile_commands.json` 并通过 `--query-driver` 自动提取交叉编译器头文件，彻底告别满屏假红波浪线。
 * **一键烧录与调试**：`Ctrl + Shift + B` 选择「只编译」或「编译并烧录」，`F5` 直接断点调试并实时查看外设寄存器（SVD）。
 
+![VS Code 现代 STM32 开发环境全景指南](docs/images/overview.jpg)
+
 ---
 
 ## 目录
