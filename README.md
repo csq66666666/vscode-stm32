@@ -322,7 +322,7 @@ CompileFlags:
           "args": ["-NoProfile", "-Command"]
         }
       },
-      "problemMatcher": ["$gcc"],
+      "problemMatcher": [],
       "group": "build",
       "presentation": {
         "reveal": "always",
