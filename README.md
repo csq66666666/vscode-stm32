@@ -33,6 +33,7 @@
 - [九、第 7 步：DAP-Link 接线、编译、烧录与调试](#九第-7-步dap-link-接线编译烧录与调试)
 - [十、常见坑与排查指南](#十常见坑与排查指南)
 - [十一、附录：每个安装的工具分别是干什么的？](#十一附录每个安装的工具分别是干什么的)
+- [进阶规范：STM32CubeMX + FreeRTOS 三层架构（BSP / Mode / App）与 AI 代码生成指南](docs/STM32_FREERTOS_THREE_LAYER_GUIDE.md)
 
 ---
 
@@ -475,3 +476,11 @@ flowchart TD
 | **VS Code 插件：`Cortex-Debug`** | ARM 调试控制台 | VS Code 里的调试图形界面。当你按 `F5` 时，它会帮你启动 `OpenOCD` 和 `arm-none-eabi-gdb`，并把堆栈、变量、断点以及外设寄存器图形化地展示在 VS Code 侧边栏里。 |
 | **`.svd` 文件** | 芯片外设寄存器说明书 | 一份纯 XML 数据文档，告诉 `Cortex-Debug` 每个外设寄存器（如 `GPIOA->ODR`、`RCC->CR`）在内存里的具体地址和每一位的含义。没有它照样能正常调试 C 变量，有了它才能在侧边栏直观查看和修改寄存器。 |
 | **DAP-Link (CMSIS-DAP)** | 物理硬件下载器 | 插在电脑和 STM32 开发板之间的那根小硬件棒，负责把电脑发来的 USB 数据转成芯片引脚上的 **SWD（`SWDIO` + `SWCLK`）电信号**。 |
+
+---
+
+## 十二、进阶延伸：FreeRTOS 三层架构规范与 AI 提示词模板
+
+当环境搭通后，如果你想直接套用一套带 **CubeMX 配置细则 + `BSP → Mode → App` 严格分层 + 静态多实例表 + 软件看门狗（Daemon）+ 可复制给 AI 的提示词模板** 的标准工程规范，请继续查看：
+
+👉 **[STM32CubeMX + FreeRTOS 三层架构工程搭建规范与 AI 生成指南](docs/STM32_FREERTOS_THREE_LAYER_GUIDE.md)**
