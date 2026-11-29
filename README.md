@@ -261,6 +261,8 @@ test/
 ```yaml
 CompileFlags:
   BuiltinHeaders: QueryDriver
+Diagnostics:
+  UnusedIncludes: None
 ```
 
 #### 2. `.vscode/settings.json`（对接 CMakePresets 与 clangd）
